@@ -1,0 +1,12 @@
+2026-12-10 17:34:08,382 | ERROR | Oracle (usuario repetido): ORA-00001: restricción única (POO.UQ_USUARIO_RUT) violada
+Help: https://docs.oracle.com/error-help/db/ora-00001/
+2026-12-11 11:14:31,525 | ERROR | No se pudo conectar a Oracle: DPY-6005: cannot connect to database (CONNECTION_ID=NqOH1tAS5J+UVwiJ8hsRaA==).
+[WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+2026-12-11 11:14:53,560 | ERROR | No se pudo conectar a Oracle: DPY-6005: cannot connect to database (CONNECTION_ID=ZYJIrfEd91a3WXQ0X9Qzfw==).
+DPY-6001: Service "XEPDB1" is not registered with the listener at host "192.168.1.193" port 1521. (Similar to ORA-12514)
+2026-12-11 16:26:16,792 | ERROR | No se pudo conectar a Oracle: DPY-6005: cannot connect to database (CONNECTION_ID=Nn+hVPFiDrKnsGTghc0xmw==).
+[WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+2026-12-11 17:35:04,815 | ERROR | Oracle (destino en uso): ORA-02292: restricción de integridad (POO.FK_PD_DESTINO) violada - registro secundario encontrado
+Help: https://docs.oracle.com/error-help/db/ora-02292/
+2026-12-11 17:35:25,925 | ERROR | Oracle (paquete con reservas): ORA-02292: restricción de integridad (POO.FK_RESERVA_PAQUETE) violada - registro secundario encontrado
+Help: https://docs.oracle.com/error-help/db/ora-02292/
